@@ -1,0 +1,1 @@
+The Elite Dangerous Mission Log is live!  Actively seeking Beta testers to "break" the code and provide feedback.
